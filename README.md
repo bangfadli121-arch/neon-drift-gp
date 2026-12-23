@@ -1,5 +1,10 @@
 # NEON DRIFT GP — Sunset Coast Kart Racer
 
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/bangfadli121-arch/neon-drift-gp/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/bangfadli121-arch/neon-drift-gp/reward.svg)
+
+
 A complete kart racing game in one static page: `game/index.html` runs
 offline in desktop Chrome with no build step and no network.
 
